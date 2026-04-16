@@ -1,0 +1,22 @@
+id = "vscode-dark-2026"
+name = "vscode-dark-2026"
+version = "0.0.10"
+schema_version = 1
+description = "A port of VSCode Dark 2026"
+repository = "https://github.com/gannond0rf/vscode-dark-2026"
+authors = ["Zed Theme Importer"]
+themes = ["themes/vscode_dark_2026.json"]
+icon_themes = []
+languages = []
+
+[lib]
+
+[grammars]
+
+[language_servers]
+
+[context_servers]
+
+[slash_commands]
+
+[indexed_docs_providers]
